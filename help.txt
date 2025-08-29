@@ -1,0 +1,37 @@
+Basic OS Shell User Manual
+
+cd - Change Directory
+Usage: cd <directory>
+Description: Change the current working directory to the specified directory.
+Example: cd C:\Users
+
+clr - Clear Screen
+Description: Clear the display screen.
+
+dir - List Directory Contents
+Usage: dir [<directory>]
+Description: List the contents of the specified directory. If no directory is provided, list the contents of the current directory.
+
+environ - Display Environment Variables
+Description: Display all environment strings.
+
+echo - Echo Command
+Usage: echo <comment>
+Description: Display a comment on the screen, followed by a new line. Multiple spaces/tabs are reduced to a single space.
+
+help - Help Manual
+Description: Display the user manual using the more filter, providing information and usage instructions for shell commands.
+
+pause - Pause Operation
+Description: Pause shell operations until 'Enter' is pressed.
+
+quit - Quit Command
+Description: Exit the shell.
+
+chmod - File Permissions
+Usage: chmod <filename> <permissions>
+Description: Modify file permissions for the specified file.
+
+chown - Change Ownership
+Usage: chown <filename> <owner> [<group>]
+Description: Change the ownership of a file or directory, specifying the new owner and/or group.
